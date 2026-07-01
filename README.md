@@ -150,16 +150,16 @@ The project follows a standard **Proto → Serve → Consume** architecture patt
 ```mermaid
 graph TD
     subgraph Prototyping
-        nb[simplellmLCEL.ipynb] -->|Validate Chain| chain[prompt | model | parser]
+        nb["simplellmLCEL.ipynb"] -->|Validate Chain| chain["prompt | model | parser"]
     end
     
     subgraph Server Deployment
-        chain -->|Port to serve.py| fastapi[FastAPI & LangServe App]
-        fastapi -->|Exposes REST Route| route[/chain/invoke]
+        chain -->|Port to serve.py| fastapi["FastAPI & LangServe App"]
+        fastapi -->|Exposes REST Route| route["/chain/invoke"]
     end
     
     subgraph Client Application
-        route -->|HTTP POST Request| client[client.py Streamlit App]
+        route -->|HTTP POST Request| client["client.py Streamlit App"]
         client -->|User Input| user((User Web UI))
     end
 ```
