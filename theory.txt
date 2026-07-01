@@ -1,0 +1,8 @@
+--------What is Langchain Expression Language--------
+LCEL is a way to chain together different components of LangChain to create complex applications.
+
+Basically what we do is we pass the prompts to the LLM and get the response.
+
+But we can do more than that. We can use LCEL to create complex applications.
+
+LCEL is a way to chain together different components of LangChain to create complex applications.

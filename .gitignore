@@ -1,0 +1,64 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache and Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Environment Configurations & API Keys
+.env
+
+# System-specific Files
+.DS_Store
+Thumbs.db
+
+# IDE and Project Configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Distribution, Build, and Packaging Artifacts
+build/
+dist/
+*.egg-info/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+
+# Log Files
+*.log
+
+# Testing, Coverage, and Linters
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.noserc
+nosetests.xml
+coverage.xml
+.hypothesis/
+.mypy_cache/
+.pyre/
+
+# Temporary Files
+*.tmp
+*.temp
+*~
